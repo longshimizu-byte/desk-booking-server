@@ -1,0 +1,116 @@
+{
+  "state": {
+    "seats": [
+      {
+        "id": "D-01",
+        "type": "デスク",
+        "icon": "ti-desk",
+        "status": "active",
+        "note": ""
+      },
+      {
+        "id": "D-02",
+        "type": "デスク",
+        "icon": "ti-desk",
+        "status": "broken",
+        "note": "天板にひび · 修理依頼済"
+      },
+      {
+        "id": "D-03",
+        "type": "デスク",
+        "icon": "ti-desk",
+        "status": "active",
+        "note": ""
+      },
+      {
+        "id": "M-01",
+        "type": "会議室",
+        "icon": "ti-users",
+        "status": "active",
+        "note": ""
+      },
+      {
+        "id": "M-02",
+        "type": "会議室",
+        "icon": "ti-users",
+        "status": "active",
+        "note": ""
+      },
+      {
+        "id": "P-01",
+        "type": "個室",
+        "icon": "ti-door",
+        "status": "maintenance",
+        "note": "空調メンテナンス",
+        "maintStart": "2026-05-20",
+        "maintEnd": "2026-05-22"
+      },
+      {
+        "id": "L-01",
+        "type": "実験室",
+        "icon": "ti-flask",
+        "status": "maintenance",
+        "note": "機器校正",
+        "maintStart": "2026-05-13",
+        "maintEnd": "2026-05-15"
+      },
+      {
+        "id": "L-02",
+        "type": "実験室",
+        "icon": "ti-flask",
+        "status": "active",
+        "note": ""
+      }
+    ],
+    "bookings": {
+      "D-01": {
+        "0": []
+      },
+      "D-02": {
+        "0": [
+          {
+            "who": "田中 健太",
+            "s": 10,
+            "e": 18
+          }
+        ]
+      },
+      "D-03": {
+        "0": [],
+        "2": []
+      },
+      "M-01": {
+        "0": [],
+        "1": []
+      },
+      "M-02": {
+        "1": []
+      },
+      "P-01": {
+        "0": [],
+        "1": []
+      },
+      "L-01": {
+        "0": [
+          {
+            "who": "山田 太郎",
+            "s": 9,
+            "e": 12
+          },
+          {
+            "who": "高橋 学",
+            "s": 14,
+            "e": 18
+          }
+        ]
+      },
+      "L-02": {
+        "1": [],
+        "2": []
+      }
+    },
+    "weeklyRules": [],
+    "userName": ""
+  },
+  "updatedAt": 1778580644782
+}
